@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown to HTML Converter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <h1>Markdown to HTML Converter</h1>
+
+  <div id="container">
+    <div class="container">
+      <h2>Markdown Input:</h2>
+      <textarea id="markdown-input" placeholder="Enter your markdown here..."></textarea>
+    </div>
+
+    <div class="container">
+      <h2>Raw HTML Output:</h2>
+      <div id="html-output"></div>
+      <button id="copy-html">Copy HTML</button>
+    </div>
+
+    <div class="container">
+      <h2>HTML Preview:</h2>
+      <div id="preview"></div>
+    </div>
+  </div>
+
+  <div id="disclaimer">
+    ⚠️ <strong>Disclaimer:</strong> This converter implements a simplified Markdown parser using
+    regular expressions. It does not fully support the Markdown specification and may fail with
+    complex or nested syntax. Intended for learning purposes only.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
